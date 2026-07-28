@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazin. | Online Shopping</title>
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/hero.css">
+    <link rel="stylesheet" href="styles/products.css">
+    <link rel="stylesheet" href="styles/cart.css">
+    <link rel="stylesheet" href="styles/footer.css">
+  </head>
+  <body>
+    <!-- ===== Header ===== -->
+    <header class="header">
+      <a class="header-logo" href="#">
+        <span class="logo-text">amaz<span>in</span>.</span>
+      </a>
+
+      <div class="header-delivery">
+        <span class="line-1">Deliver to</span>
+        <span class="line-2">📍 New York 10001</span>
+      </div>
+
+      <form class="header-search" id="search-form">
+        <select class="search-category-select" aria-label="Search category">
+          <option>All</option>
+          <option>Electronics</option>
+          <option>Home</option>
+          <option>Fashion</option>
+          <option>Sports</option>
+        </select>
+        <input class="search-input" id="search-input" type="text" placeholder="Search amazin." aria-label="Search">
+        <button class="search-submit" type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#131921" stroke-width="2.5"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </form>
+
+      <div class="header-lang">
+        <span class="line-2">🇺🇸 EN</span>
+      </div>
+
+      <div class="header-account">
+        <span class="line-1">Hello, sign in</span>
+        <span class="line-2">Account &amp; Lists</span>
+      </div>
+
+      <div class="header-orders">
+        <span class="line-1">Returns</span>
+        <span class="line-2">&amp; Orders</span>
+      </div>
+
+      <button class="header-cart" id="cart-open-btn" aria-label="Open cart">
+        <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L22 6H6"></path><circle cx="9" cy="21" r="1.4" fill="white"></circle><circle cx="18" cy="21" r="1.4" fill="white"></circle></svg>
+        <span class="cart-count" id="cart-count">0</span>
+        <span class="cart-text">Cart</span>
+      </button>
+    </header>
+
+    <nav class="subnav">
+      <div class="subnav-item all">☰ All</div>
+      <div class="subnav-item">Today's Deals</div>
+      <div class="subnav-item">Electronics</div>
+      <div class="subnav-item">Home &amp; Kitchen</div>
+      <div class="subnav-item">Fashion</div>
+      <div class="subnav-item">Sports &amp; Outdoors</div>
+      <div class="subnav-item">Books</div>
+      <div class="subnav-item">Beauty</div>
+      <div class="subnav-item">Prime Video</div>
+    </nav>
+
+    <!-- ===== Hero Carousel ===== -->
+    <section class="hero">
+      <div class="hero-track" id="hero-track">
+        <div class="hero-slide" style="background: linear-gradient(120deg, #ff9900, #b16a00);">
+          <div class="hero-slide-content">
+            <h2>Deals up to 60% off</h2>
+            <p>Refresh your electronics for less, this week only</p>
+          </div>
+        </div>
+        <div class="hero-slide" style="background: linear-gradient(120deg, #00a8e1, #005f7f);">
+          <div class="hero-slide-content">
+            <h2>Home essentials, delivered fast</h2>
+            <p>Everything you need for a cozier home</p>
+          </div>
+        </div>
+        <div class="hero-slide" style="background: linear-gradient(120deg, #7c4dff, #3a1c99);">
+          <div class="hero-slide-content">
+            <h2>New season, new style</h2>
+            <p>Shop the latest fashion arrivals</p>
+          </div>
+        </div>
+        <div class="hero-slide" style="background: linear-gradient(120deg, #2e8b57, #1a4d32);">
+          <div class="hero-slide-content">
+            <h2>Gear up for the outdoors</h2>
+            <p>Top-rated sports &amp; outdoor equipment</p>
+          </div>
+        </div>
+      </div>
+      <button class="hero-arrow prev" id="hero-prev" aria-label="Previous slide">&#10094;</button>
+      <button class="hero-arrow next" id="hero-next" aria-label="Next slide">&#10095;</button>
+      <div class="hero-dots" id="hero-dots"></div>
+    </section>
+
+    <main class="container hero-overlap">
+      <!-- ===== Deal category cards ===== -->
+      <div class="deal-cards">
+        <div class="deal-card">
+          <h3>Refresh your workspace</h3>
+          <div class="deal-card-grid">
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#e0f2ff,#b3dcff);">⌨️</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#fff0e0,#ffd9b3);">🖱️</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#eaffea,#c8ffc8);">🖥️</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#f3e0ff,#ddb3ff);">🎧</div>
+          </div>
+          <div class="deal-card-footer">Shop electronics</div>
+        </div>
+        <div class="deal-card">
+          <h3>Refresh your space</h3>
+          <div class="deal-card-grid">
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#fff8e0,#ffe9b3);">🪴</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#e0fff5,#b3ffe4);">☕</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#ffe0e8,#ffb3c6);">🕯️</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#e0e8ff,#b3c6ff);">🛋️</div>
+          </div>
+          <div class="deal-card-footer">Shop home &amp; kitchen</div>
+        </div>
+        <div class="deal-card">
+          <h3>Level up your style</h3>
+          <div class="deal-card-grid">
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#ffe0f0,#ffb3d9);">👟</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#e0f0ff,#b3d9ff);">🎒</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#f0ffe0,#d9ffb3);">⌚</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#fff0f5,#ffd9e8);">🕶️</div>
+          </div>
+          <div class="deal-card-footer">Shop fashion</div>
+        </div>
+        <div class="deal-card">
+          <h3>Get outside</h3>
+          <div class="deal-card-grid">
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#e8ffe0,#c6ffb3);">⛺</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#e0fffa,#b3ffee);">🥾</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#fff5e0,#ffe0b3);">🏀</div>
+            <div class="deal-thumb" style="background: linear-gradient(135deg,#f0e0ff,#d9b3ff);">🚴</div>
+          </div>
+          <div class="deal-card-footer">Shop sports &amp; outdoors</div>
+        </div>
+      </div>
+
+      <!-- ===== Product listing ===== -->
+      <h2 class="section-title">Today's picks for you</h2>
+
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-chip active" data-category="all">All</button>
+        <button class="filter-chip" data-category="Electronics">Electronics</button>
+        <button class="filter-chip" data-category="Home">Home &amp; Kitchen</button>
+        <button class="filter-chip" data-category="Fashion">Fashion</button>
+        <button class="filter-chip" data-category="Sports">Sports &amp; Outdoors</button>
+      </div>
+
+      <section class="product-grid" id="product-grid">
+        <!-- Product cards are rendered here by script.js -->
+      </section>
+    </main>
+
+    <!-- ===== Cart Drawer ===== -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="cart-close" id="cart-close-btn" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-subtotal">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <button class="checkout-btn" id="checkout-btn">Proceed to checkout</button>
+      </div>
+    </aside>
+
+    <!-- ===== Footer ===== -->
+    <button class="back-to-top" id="back-to-top">Back to top</button>
+    <footer class="footer-main">
+      <div class="footer-columns">
+        <div>
+          <h4>Get to Know Us</h4>
+          <ul>
+            <li>About amazin.</li>
+            <li>Careers</li>
+            <li>Press Releases</li>
+            <li>amazin. Science</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Make Money with Us</h4>
+          <ul>
+            <li>Sell products</li>
+            <li>Become an Affiliate</li>
+            <li>Advertise Your Products</li>
+            <li>Host a Hub</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Payment Products</h4>
+          <ul>
+            <li>Business Card</li>
+            <li>Shop with Points</li>
+            <li>Reload Your Balance</li>
+            <li>Currency Converter</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Let Us Help You</h4>
+          <ul>
+            <li>Your Account</li>
+            <li>Your Orders</li>
+            <li>Shipping Rates &amp; Policies</li>
+            <li>Returns &amp; Replacements</li>
+            <li>Help</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <div class="footer-bottom">
+      <div class="footer-logo">amaz<span>in</span>.</div>
+      <div class="footer-links">
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Your Ads Privacy Choices</a>
+      </div>
+      <div>This is a fan-made practice project, not affiliated with Amazon.com, Inc.</div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
